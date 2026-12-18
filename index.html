@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teduh Kopi – Coffee Shop di Yogyakarta | Kaliurang, Prawirotaman, Kotabaru</title>
+<meta name="description" content="Teduh Kopi, coffee shop dengan 3 cabang di Yogyakarta. Arabika Menoreh dan Kintamani disangrai sendiri, Wi-Fi, colokan, buka sampai 00.00. Lihat menu dan pesan via WhatsApp.">
+<meta name="theme-color" content="#2A1D16">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Teduh Kopi – Tempat Berteduh, Secangkir Demi Secangkir">
+<meta property="og:description" content="Coffee shop dengan 3 cabang di Yogyakarta. Lihat menu, pilih cabang terdekat, pesan via WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1200&q=70&fm=jpg">
+<meta property="og:locale" content="id_ID">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232A1D16'/%3E%3Ctext x='14' y='46' font-family='Arial' font-weight='700' font-size='40' fill='%23F4ECE1'%3Et%3C/text%3E%3Ccircle cx='46' cy='42' r='5' fill='%23C4643A'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+<!-- SEO lokal: satu CafeOrCoffeeShop per cabang. Ganti "sameAs" dengan URL Google Business Profile tiap cabang. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#teduh-kopi",
+      "name": "Teduh Kopi",
+      "slogan": "Tempat Berteduh, Secangkir Demi Secangkir",
+      "foundingDate": "2019",
+      "sameAs": ["https://www.instagram.com/teduhkopi.jogja"]
+    },
+    {
+      "@type": "CafeOrCoffeeShop",
+      "name": "Teduh Kopi Kaliurang",
+      "parentOrganization": { "@id": "#teduh-kopi" },
+      "address": { "@type": "PostalAddress", "streetAddress": "Jl. Contoh Kaliurang Km 5 No. 10", "addressLocality": "Yogyakarta", "addressRegion": "DI Yogyakarta", "addressCountry": "ID" },
+      "telephone": "+62-812-0000-1111",
+      "servesCuisine": "Kopi",
+      "priceRange": "Rp18.000–Rp32.000",
+      "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "08:00", "closes": "23:00" }],
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "Wi-Fi", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Colokan tiap meja", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Mushola", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Area outdoor", "value": true }
+      ],
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Teduh+Kopi+Kaliurang+Yogyakarta",
+      "sameAs": ["https://g.page/GANTI-DENGAN-PROFIL-KALIURANG"]
+    },
+    {
+      "@type": "CafeOrCoffeeShop",
+      "name": "Teduh Kopi Prawirotaman",
+      "parentOrganization": { "@id": "#teduh-kopi" },
+      "address": { "@type": "PostalAddress", "streetAddress": "Jl. Contoh Prawirotaman No. 21", "addressLocality": "Yogyakarta", "addressRegion": "DI Yogyakarta", "addressCountry": "ID" },
+      "telephone": "+62-812-0000-1111",
+      "servesCuisine": "Kopi",
+      "priceRange": "Rp18.000–Rp32.000",
+      "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "07:00", "closes": "22:00" }],
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "Wi-Fi", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Taman belakang", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Ramah hewan", "value": true }
+      ],
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Teduh+Kopi+Prawirotaman+Yogyakarta",
+      "sameAs": ["https://g.page/GANTI-DENGAN-PROFIL-PRAWIROTAMAN"]
+    },
+    {
+      "@type": "CafeOrCoffeeShop",
+      "name": "Teduh Kopi Kotabaru",
+      "parentOrganization": { "@id": "#teduh-kopi" },
+      "address": { "@type": "PostalAddress", "streetAddress": "Jl. Contoh Suroto No. 8", "addressLocality": "Yogyakarta", "addressRegion": "DI Yogyakarta", "addressCountry": "ID" },
+      "telephone": "+62-812-0000-1111",
+      "servesCuisine": "Kopi",
+      "priceRange": "Rp18.000–Rp32.000",
+      "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "09:00", "closes": "23:59" }],
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "Wi-Fi", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Ruang meeting 8 orang", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Mushola", "value": true }
+      ],
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Teduh+Kopi+Kotabaru+Yogyakarta",
+      "sameAs": ["https://g.page/GANTI-DENGAN-PROFIL-KOTABARU"]
+    }
+  ]
+}
+</script>
+
+<!-- Google Analytics 4: isi ID pengukuran di js/main.js (GA_MEASUREMENT_ID). -->
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#konten">Lewati ke konten</a>
+
+<!-- 1. Header -->
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a href="#beranda" class="logo" aria-label="Teduh Kopi, ke atas halaman">teduh<span>.</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-utama" aria-label="Buka menu navigasi">
+      <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="line-top" d="M4 7h16"/><path class="line-mid" d="M4 12h16"/><path class="line-bot" d="M4 17h16"/></svg>
+    </button>
+    <nav id="nav-utama" class="nav" aria-label="Menu utama">
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#cerita">Cerita</a></li>
+        <li><a href="#suasana">Suasana</a></li>
+        <li><a href="#cabang">Cabang</a></li>
+      </ul>
+      <a href="#cabang" class="btn btn-light nav-cta">Pesan Sekarang</a>
+    </nav>
+  </div>
+</header>
+
+<main id="konten">
+
+<!-- 2. Hero -->
+<section id="beranda" class="hero">
+  <div class="container hero-text">
+    <p class="eyebrow eyebrow-lines">Coffee shop · Yogyakarta</p>
+    <h1>Tempat berteduh, <span class="accent">secangkir</span> demi secangkir.</h1>
+    <p class="hero-sub">Biji arabika Menoreh dan Kintamani, disangrai sendiri tiap minggu. Datang untuk nugas, ngobrol, atau sekadar diam sebentar.</p>
+    <div class="hero-actions">
+      <a href="#menu" class="btn btn-primary btn-lg">Lihat Menu
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="#cabang" class="btn btn-outline-light btn-lg">Cari Cabang</a>
+    </div>
+    <dl class="hero-stats">
+      <div><dt>3</dt><dd>cabang di Jogja</dd></div>
+      <div><dt>s.d. 00.00</dt><dd>buka sampai malam</dd></div>
+      <div><dt data-min-price>Rp18rb</dt><dd>harga mulai</dd></div>
+    </dl>
+
+    <div class="hero-visual">
+      <img class="hero-photo"
+           src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1600&q=70&fm=webp&fit=crop&crop=entropy"
+           srcset="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=70&fm=webp&fit=crop 800w,
+                   https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1600&q=70&fm=webp&fit=crop 1600w"
+           sizes="(max-width: 1240px) 100vw, 1176px"
+           width="1600" height="700" fetchpriority="high"
+           alt="Suasana bar kopi Teduh dengan meja kayu dan lampu gantung yang hangat">
+      <img class="hero-beans" loading="lazy"
+           src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=400&h=400&q=70&fm=webp&fit=crop"
+           width="200" height="200" alt="Biji kopi sangrai dari dekat">
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 150 150" width="150" height="150">
+          <defs><path id="badge-ring" d="M75 75m-58 0a58 58 0 1 1 116 0a58 58 0 1 1 -116 0"/></defs>
+          <circle cx="75" cy="75" r="74" fill="#C4643A"/>
+          <g class="badge-text"><text fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" letter-spacing="3"><textPath href="#badge-ring">DISANGRAI SENDIRI · SEJAK 2019 · </textPath></text></g>
+          <path d="M75 58c-9 8-9 26 0 34c9-8 9-26 0-34z" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+          <path d="M75 60v30" stroke="#FFFFFF" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2"><path d="M6 8h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5V8z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M9 3v2M12 3v2"/></svg>
+        </div>
+        <div>
+          <div class="hero-card-label">Signature</div>
+          <div class="hero-card-name">Es Kopi Teduh</div>
+          <div class="hero-card-price" data-price-of="es-kopi-teduh">Rp24.000</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ribbon" aria-hidden="true">
+    <div class="ribbon-track" id="ribbon-track">
+      <span>Es Kopi Teduh</span><span>Kopi Tubruk Menoreh</span><span>Cokelat Rempah</span><span>Manual Brew V60</span><span>Es Kopi Pandan</span><span>Nasi Goreng Teduh</span>
+      <span>Es Kopi Teduh</span><span>Kopi Tubruk Menoreh</span><span>Cokelat Rempah</span><span>Manual Brew V60</span><span>Es Kopi Pandan</span><span>Nasi Goreng Teduh</span>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Menu andalan -->
+<section class="section section-dark" aria-labelledby="andalan-judul">
+  <div class="container">
+    <p class="eyebrow">Menu Andalan</p>
+    <h2 id="andalan-judul">Yang paling sering dipesan ulang</h2>
+    <div class="signature-grid">
+      <article class="signature-card">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=700&h=700&q=70&fm=webp&fit=crop" width="700" height="700" alt="Es kopi susu gula aren dalam gelas bening">
+        <div class="signature-head"><h3>Es Kopi Teduh</h3><span class="price" data-price-of="es-kopi-teduh">Rp24.000</span></div>
+        <p>Espresso, susu segar, dan gula aren Kulon Progo. Manisnya pas, tidak bikin enek.</p>
+      </article>
+      <article class="signature-card">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?w=700&h=700&q=70&fm=webp&fit=crop" width="700" height="700" alt="Secangkir cokelat panas dengan rempah">
+        <div class="signature-head"><h3>Cokelat Rempah</h3><span class="price" data-price-of="cokelat-rempah">Rp26.000</span></div>
+        <p>Cokelat hitam dengan kayu manis dan jahe. Hangat untuk sore yang hujan.</p>
+      </article>
+      <article class="signature-card">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=700&h=700&q=70&fm=webp&fit=crop" width="700" height="700" alt="Sepiring nasi goreng dengan telur ceplok">
+        <div class="signature-head"><h3>Nasi Goreng Teduh</h3><span class="price" data-price-of="nasi-goreng-teduh">Rp32.000</span></div>
+        <p>Nasi goreng kampung, telur ceplok, kerupuk. Teman nugas sampai malam.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Menu lengkap -->
+<section id="menu" class="section section-menu" aria-labelledby="menu-judul">
+  <div class="container container-narrow">
+    <h2 id="menu-judul" class="center">Menu lengkap</h2>
+    <p class="center muted">Harga berlaku di semua cabang.</p>
+    <div class="tabs" role="tablist" aria-label="Kategori menu" id="menu-tabs">
+      <!-- Diisi dari data/menu.json -->
+    </div>
+    <ul class="menu-list" id="menu-list" role="tabpanel" aria-live="polite">
+      <li class="menu-loading">Memuat menu…</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 5. Cerita -->
+<section id="cerita" class="section section-sand" aria-labelledby="cerita-judul">
+  <div class="container story">
+    <img class="story-photo" loading="lazy"
+         src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1000&h=800&q=70&fm=webp&fit=crop"
+         width="1000" height="800" alt="Barista menyeduh kopi manual dengan dripper dan teko leher angsa">
+    <div class="story-text">
+      <p class="eyebrow eyebrow-dark">Cerita Kami</p>
+      <h2 id="cerita-judul">Dari gerobak dekat kampus, sejak 2019</h2>
+      <p class="lead">Teduh Kopi dimulai dari gerobak kopi di dekat kampus pada 2019. Kami menyeduh biji arabika dari petani Menoreh dan Kintamani yang kami kunjungi sendiri, disangrai kecil-kecilan setiap minggu. Sekarang ada tiga cabang, tetapi niatnya sama: tempat berteduh untuk nugas, ngobrol, atau sekadar diam sebentar.</p>
+      <ul class="values">
+        <li><strong>Petani lokal</strong><span>Beli langsung dari kebun</span></li>
+        <li><strong>Sangrai sendiri</strong><span>Batch kecil tiap minggu</span></li>
+        <li><strong>Harga mahasiswa</strong><span>Mulai <span data-min-price-long>Rp18.000</span></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Suasana -->
+<section id="suasana" class="section" aria-labelledby="suasana-judul">
+  <div class="container">
+    <h2 id="suasana-judul">Suasana di Teduh</h2>
+    <ul class="facilities" aria-label="Fasilitas">
+      <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg>Wi-Fi kencang</li>
+      <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 2v6M15 2v6M6 8h12v4a6 6 0 0 1-12 0V8zM12 18v4"/></svg>Colokan di meja</li>
+      <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V11l7-6 7 6v10M10 21v-5h4v5"/></svg>Mushola</li>
+      <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 22V12M12 12c0-5 4-8 8-8 0 5-3 8-8 8zM12 15c0-4-3-6-7-6 0 4 3 6 7 6z"/></svg>Taman &amp; outdoor</li>
+    </ul>
+    <ul class="gallery">
+      <li><img loading="lazy" src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&h=600&q=70&fm=webp&fit=crop" width="800" height="600" alt="Area dalam dengan lampu gantung dan papan neon bertuliskan CAFE"></li>
+      <li><img loading="lazy" src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=800&h=600&q=70&fm=webp&fit=crop" width="800" height="600" alt="Meja kecil dengan french press di dekat jendela yang menghadap taman"></li>
+      <li><img loading="lazy" src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=800&h=600&q=70&fm=webp&fit=crop" width="800" height="600" alt="Ruang dalam yang lapang dengan meja panjang untuk nugas"></li>
+      <li><img loading="lazy" src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=800&h=600&q=70&fm=webp&fit=crop" width="800" height="600" alt="Bar kopi dengan rak kayu, lampu gantung, dan barista"></li>
+      <li><img loading="lazy" src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=800&h=600&q=70&fm=webp&fit=crop" width="800" height="600" alt="Teras luar dengan meja kayu dan tanaman"></li>
+      <li><img loading="lazy" src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=800&h=600&q=70&fm=webp&fit=crop" width="800" height="600" alt="Area dalam beratap kaca penuh tanaman gantung"></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 7. Cabang -->
+<section id="cabang" class="section section-dark" aria-labelledby="cabang-judul">
+  <div class="container">
+    <p class="eyebrow">Cabang</p>
+    <h2 id="cabang-judul">Pilih cabang terdekat</h2>
+    <p class="muted-light">Alamat dan nomor di bawah adalah contoh untuk usaha fiktif.</p>
+    <div class="branch-grid">
+      <article class="branch-card">
+        <h3>Kaliurang</h3>
+        <p class="branch-addr">Jl. Contoh Kaliurang Km 5 No. 10</p>
+        <p class="branch-hours"><strong>08.00–23.00</strong> setiap hari</p>
+        <ul class="tags"><li>Wi-Fi</li><li>Colokan tiap meja</li><li>Mushola</li><li>Area outdoor</li></ul>
+        <div class="branch-actions">
+          <a class="btn btn-dark" data-track="petunjuk_arah" data-cabang="Kaliurang" href="https://www.google.com/maps/search/?api=1&amp;query=Teduh+Kopi+Kaliurang+Yogyakarta" target="_blank" rel="noopener">Petunjuk arah</a>
+          <a class="btn btn-outline-dark" data-track="pesan_whatsapp" data-cabang="Kaliurang" href="https://wa.me/6281200001111?text=Halo%20Teduh%20Kopi%20Kaliurang%2C%20saya%20mau%20pesan%3A%20" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+        </div>
+      </article>
+      <article class="branch-card">
+        <h3>Prawirotaman</h3>
+        <p class="branch-addr">Jl. Contoh Prawirotaman No. 21</p>
+        <p class="branch-hours"><strong>07.00–22.00</strong> setiap hari</p>
+        <ul class="tags"><li>Wi-Fi</li><li>Taman belakang</li><li>Ramah hewan</li></ul>
+        <div class="branch-actions">
+          <a class="btn btn-dark" data-track="petunjuk_arah" data-cabang="Prawirotaman" href="https://www.google.com/maps/search/?api=1&amp;query=Teduh+Kopi+Prawirotaman+Yogyakarta" target="_blank" rel="noopener">Petunjuk arah</a>
+          <a class="btn btn-outline-dark" data-track="pesan_whatsapp" data-cabang="Prawirotaman" href="https://wa.me/6281200001111?text=Halo%20Teduh%20Kopi%20Prawirotaman%2C%20saya%20mau%20pesan%3A%20" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+        </div>
+      </article>
+      <article class="branch-card">
+        <h3>Kotabaru</h3>
+        <p class="branch-addr">Jl. Contoh Suroto No. 8</p>
+        <p class="branch-hours"><strong>09.00–00.00</strong> setiap hari</p>
+        <ul class="tags"><li>Wi-Fi</li><li>Ruang meeting 8 orang</li><li>Mushola</li></ul>
+        <div class="branch-actions">
+          <a class="btn btn-dark" data-track="petunjuk_arah" data-cabang="Kotabaru" href="https://www.google.com/maps/search/?api=1&amp;query=Teduh+Kopi+Kotabaru+Yogyakarta" target="_blank" rel="noopener">Petunjuk arah</a>
+          <a class="btn btn-outline-dark" data-track="pesan_whatsapp" data-cabang="Kotabaru" href="https://wa.me/6281200001111?text=Halo%20Teduh%20Kopi%20Kotabaru%2C%20saya%20mau%20pesan%3A%20" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 8. Footer -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a href="#beranda" class="logo logo-sm" aria-label="Teduh Kopi, ke atas halaman">teduh<span>.</span></a>
+    <ul class="footer-links">
+      <li><a href="https://www.instagram.com/teduhkopi.jogja" target="_blank" rel="noopener">Instagram @teduhkopi.jogja</a></li>
+      <li><a href="mailto:halo@teduhkopi.id">halo@teduhkopi.id</a></li>
+    </ul>
+    <p class="copyright">© <span id="tahun">2026</span> Teduh Kopi · Proyek portofolio, usaha fiktif. Jam buka tercantum per cabang.</p>
+  </div>
+</footer>
+</body>
+</html>

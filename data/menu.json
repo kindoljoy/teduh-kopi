@@ -1,0 +1,17 @@
+{
+  "_catatan": "Satu-satunya sumber data menu. Ubah harga di sini, semua bagian halaman ikut berubah. Harga dalam Rupiah tanpa desimal. Konten dummy untuk usaha fiktif.",
+  "kategori": ["Semua", "Kopi", "Non-Kopi", "Makanan"],
+  "menu": [
+    { "id": "es-kopi-teduh", "nama": "Es Kopi Teduh", "kategori": "Kopi", "deskripsi": "Espresso, susu segar, gula aren Kulon Progo", "harga": 24000, "label": "Signature" },
+    { "id": "kopi-tubruk-menoreh", "nama": "Kopi Tubruk Menoreh", "kategori": "Kopi", "deskripsi": "Arabika Menoreh diseduh tubruk, aroma cokelat", "harga": 18000, "label": "" },
+    { "id": "manual-brew-v60", "nama": "Manual Brew V60", "kategori": "Kopi", "deskripsi": "Pilihan biji single origin minggu ini", "harga": 30000, "label": "" },
+    { "id": "cappuccino", "nama": "Cappuccino", "kategori": "Kopi", "deskripsi": "Espresso, susu, foam tebal", "harga": 28000, "label": "" },
+    { "id": "es-kopi-pandan", "nama": "Es Kopi Pandan", "kategori": "Kopi", "deskripsi": "Espresso, susu, sirup pandan buatan sendiri", "harga": 27000, "label": "Baru" },
+    { "id": "matcha-latte", "nama": "Matcha Latte", "kategori": "Non-Kopi", "deskripsi": "Matcha Jepang dan susu segar", "harga": 29000, "label": "" },
+    { "id": "cokelat-rempah", "nama": "Cokelat Rempah", "kategori": "Non-Kopi", "deskripsi": "Cokelat hitam, kayu manis, jahe", "harga": 26000, "label": "Signature" },
+    { "id": "teh-telang-lemon", "nama": "Teh Telang Lemon", "kategori": "Non-Kopi", "deskripsi": "Teh bunga telang, perasan lemon", "harga": 20000, "label": "" },
+    { "id": "roti-bakar-srikaya", "nama": "Roti Bakar Srikaya", "kategori": "Makanan", "deskripsi": "Roti tebal, srikaya pandan, mentega", "harga": 22000, "label": "" },
+    { "id": "nasi-goreng-teduh", "nama": "Nasi Goreng Teduh", "kategori": "Makanan", "deskripsi": "Nasi goreng kampung, telur, kerupuk", "harga": 32000, "label": "Signature" },
+    { "id": "pisang-goreng-keju", "nama": "Pisang Goreng Keju", "kategori": "Makanan", "deskripsi": "Pisang kepok, keju, susu kental manis", "harga": 20000, "label": "" }
+  ]
+}
